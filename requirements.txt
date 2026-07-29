@@ -1,0 +1,7 @@
+python-telegram-bot>=21.0
+dateparser>=1.2
+python-dotenv>=1.0
+google-api-python-client>=2.120
+google-auth>=2.29
+anthropic>=0.40
+pytest>=8.0
